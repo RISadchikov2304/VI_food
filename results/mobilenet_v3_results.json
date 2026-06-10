@@ -1,0 +1,60 @@
+{
+    "model": "mobilenet_v3",
+    "classes": [
+        "apple_pie",
+        "baklava",
+        "bruschetta",
+        "caesar_salad",
+        "fried_rice",
+        "hamburger",
+        "ice_cream",
+        "pizza",
+        "ramen",
+        "steak"
+    ],
+    "epochs": 3,
+    "batch_size": 8,
+    "image_size": 224,
+    "learning_rate": 0.001,
+    "device": "cpu",
+    "trainable_part": "final classification layer only",
+    "train_time_sec": 113.2496440410614,
+    "model_size_mb": 16.273127555847168,
+    "avg_inference_time_sec": 0.0065039879480997724,
+    "test_metrics": {
+        "loss": 0.6946380319113427,
+        "accuracy": 0.784,
+        "precision": 0.7842684766106759,
+        "recall": 0.784,
+        "f1": 0.7815973414644602
+    },
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 1.3630292019615435,
+            "loss": 0.8810143586485943,
+            "accuracy": 0.7626666666666667,
+            "precision": 0.7696841392381016,
+            "recall": 0.7626666666666666,
+            "f1": 0.7617364601341885
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.8725579676630835,
+            "loss": 0.7694997399886871,
+            "accuracy": 0.7653333333333333,
+            "precision": 0.7712450883273789,
+            "recall": 0.7653333333333333,
+            "f1": 0.7619454225211874
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.7931658798428975,
+            "loss": 0.7252547213451025,
+            "accuracy": 0.7813333333333333,
+            "precision": 0.7853838132346348,
+            "recall": 0.7813333333333332,
+            "f1": 0.7793781277341463
+        }
+    ]
+}

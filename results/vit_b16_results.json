@@ -1,0 +1,60 @@
+{
+    "model": "vit_b16",
+    "classes": [
+        "apple_pie",
+        "baklava",
+        "bruschetta",
+        "caesar_salad",
+        "fried_rice",
+        "hamburger",
+        "ice_cream",
+        "pizza",
+        "ramen",
+        "steak"
+    ],
+    "epochs": 3,
+    "batch_size": 8,
+    "image_size": 224,
+    "learning_rate": 0.001,
+    "device": "cpu",
+    "trainable_part": "final classification layer only",
+    "train_time_sec": 4622.15914106369,
+    "model_size_mb": 327.3818712234497,
+    "avg_inference_time_sec": 0.16690716807047526,
+    "test_metrics": {
+        "loss": 0.3210451039015018,
+        "accuracy": 0.8866666666666667,
+        "precision": 0.8910337026188836,
+        "recall": 0.8866666666666667,
+        "f1": 0.8875657195089806
+    },
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.5948726474371266,
+            "loss": 0.4503880781765552,
+            "accuracy": 0.86,
+            "precision": 0.8639393921172138,
+            "recall": 0.86,
+            "f1": 0.8589994096333315
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.34497465750364137,
+            "loss": 0.39114514984527327,
+            "accuracy": 0.8813333333333333,
+            "precision": 0.8834924122351223,
+            "recall": 0.8813333333333333,
+            "f1": 0.8815616259169131
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.2779632837864566,
+            "loss": 0.38780553209932245,
+            "accuracy": 0.8813333333333333,
+            "precision": 0.8852386614633202,
+            "recall": 0.8813333333333333,
+            "f1": 0.8816141990155426
+        }
+    ]
+}

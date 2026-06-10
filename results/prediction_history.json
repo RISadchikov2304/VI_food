@@ -1,0 +1,155 @@
+[
+    {
+        "datetime": "2026-06-10 10:33:58",
+        "image": "/home/irezer/practice_food/data/test/pizza/1399531.jpg",
+        "top3": [
+            {
+                "class": "pizza",
+                "confidence": 0.9412
+            },
+            {
+                "class": "bruschetta",
+                "confidence": 0.0575
+            },
+            {
+                "class": "apple_pie",
+                "confidence": 0.0005
+            }
+        ],
+        "prediction": "pizza",
+        "confidence": 0.9412
+    },
+    {
+        "datetime": "2026-06-10 10:36:35",
+        "prediction": "apple_pie",
+        "confidence": 0.7234,
+        "top3": [
+            {
+                "class": "apple_pie",
+                "confidence": 0.7234
+            },
+            {
+                "class": "ice_cream",
+                "confidence": 0.1576
+            },
+            {
+                "class": "fried_rice",
+                "confidence": 0.0532
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-10 10:38:44",
+        "prediction": "apple_pie",
+        "confidence": 0.9121,
+        "top3": [
+            {
+                "class": "apple_pie",
+                "confidence": 0.9121
+            },
+            {
+                "class": "ice_cream",
+                "confidence": 0.072
+            },
+            {
+                "class": "baklava",
+                "confidence": 0.0096
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-10 10:39:04",
+        "prediction": "baklava",
+        "confidence": 0.4408,
+        "top3": [
+            {
+                "class": "baklava",
+                "confidence": 0.4408
+            },
+            {
+                "class": "ice_cream",
+                "confidence": 0.2365
+            },
+            {
+                "class": "apple_pie",
+                "confidence": 0.1991
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-10 10:39:25",
+        "prediction": "bruschetta",
+        "confidence": 0.5707,
+        "top3": [
+            {
+                "class": "bruschetta",
+                "confidence": 0.5707
+            },
+            {
+                "class": "caesar_salad",
+                "confidence": 0.3976
+            },
+            {
+                "class": "baklava",
+                "confidence": 0.0113
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-10 10:57:59",
+        "prediction": "hamburger",
+        "confidence": 0.9713,
+        "top3": [
+            {
+                "class": "hamburger",
+                "confidence": 0.9713
+            },
+            {
+                "class": "bruschetta",
+                "confidence": 0.0246
+            },
+            {
+                "class": "apple_pie",
+                "confidence": 0.0017
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-10 10:58:12",
+        "prediction": "pizza",
+        "confidence": 0.9948,
+        "top3": [
+            {
+                "class": "pizza",
+                "confidence": 0.9948
+            },
+            {
+                "class": "bruschetta",
+                "confidence": 0.0031
+            },
+            {
+                "class": "apple_pie",
+                "confidence": 0.0013
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-10 12:36:02",
+        "prediction": "pizza",
+        "confidence": 0.9919,
+        "top3": [
+            {
+                "class": "pizza",
+                "confidence": 0.9919
+            },
+            {
+                "class": "bruschetta",
+                "confidence": 0.0072
+            },
+            {
+                "class": "apple_pie",
+                "confidence": 0.0005
+            }
+        ]
+    }
+]

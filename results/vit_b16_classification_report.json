@@ -1,0 +1,75 @@
+{
+    "apple_pie": {
+        "precision": 0.7176470588235294,
+        "recall": 0.8133333333333334,
+        "f1-score": 0.7625,
+        "support": 75.0
+    },
+    "baklava": {
+        "precision": 0.8923076923076924,
+        "recall": 0.7733333333333333,
+        "f1-score": 0.8285714285714286,
+        "support": 75.0
+    },
+    "bruschetta": {
+        "precision": 0.8313253012048193,
+        "recall": 0.92,
+        "f1-score": 0.8734177215189873,
+        "support": 75.0
+    },
+    "caesar_salad": {
+        "precision": 0.9705882352941176,
+        "recall": 0.88,
+        "f1-score": 0.9230769230769231,
+        "support": 75.0
+    },
+    "fried_rice": {
+        "precision": 0.8947368421052632,
+        "recall": 0.9066666666666666,
+        "f1-score": 0.9006622516556292,
+        "support": 75.0
+    },
+    "hamburger": {
+        "precision": 0.9594594594594594,
+        "recall": 0.9466666666666667,
+        "f1-score": 0.9530201342281879,
+        "support": 75.0
+    },
+    "ice_cream": {
+        "precision": 0.8918918918918919,
+        "recall": 0.88,
+        "f1-score": 0.8859060402684564,
+        "support": 75.0
+    },
+    "pizza": {
+        "precision": 0.9583333333333334,
+        "recall": 0.92,
+        "f1-score": 0.9387755102040817,
+        "support": 75.0
+    },
+    "ramen": {
+        "precision": 0.9459459459459459,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9395973154362416,
+        "support": 75.0
+    },
+    "steak": {
+        "precision": 0.8481012658227848,
+        "recall": 0.8933333333333333,
+        "f1-score": 0.8701298701298701,
+        "support": 75.0
+    },
+    "accuracy": 0.8866666666666667,
+    "macro avg": {
+        "precision": 0.8910337026188836,
+        "recall": 0.8866666666666667,
+        "f1-score": 0.8875657195089806,
+        "support": 750.0
+    },
+    "weighted avg": {
+        "precision": 0.8910337026188837,
+        "recall": 0.8866666666666667,
+        "f1-score": 0.8875657195089806,
+        "support": 750.0
+    }
+}
